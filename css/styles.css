@@ -1666,3 +1666,15 @@ a {
 .case-notes .sticky-note.pink { --note: #ffc1d1; }
 .case-notes .sticky-note.green { --note: #c4ecc0; }
 .case-notes .sticky-note.blue { --note: #c3e2fa; }
+
+/* ---------- Imagens do estudo de caso ---------- */
+.shots { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px; align-items: start; margin: 30px 0 8px; }
+.shots.cover, .shots.single { grid-template-columns: minmax(0, 1fr); max-width: 860px; }
+.shot { position: relative; margin: 0; padding: 12px 12px 10px; background: #fff; box-shadow: var(--shadow-lift); transform: rotate(-0.6deg); }
+.shot:nth-child(even) { transform: rotate(0.7deg); }
+.shot::before { content: ''; position: absolute; top: -12px; left: 50%; width: 90px; height: 24px; margin-left: -45px; background: var(--tape-yellow); transform: rotate(-2deg); }
+.shot:nth-child(even)::before { background: var(--tape-sky); transform: rotate(2deg); }
+.shot img { display: block; width: 100%; height: auto; }
+.shot figcaption { padding-top: 8px; text-align: center; font-family: 'Shadows Into Light', cursive; font-size: 1.15rem; }
+.case-actions { display: flex; flex-wrap: wrap; gap: 18px; }
+@media (max-width: 700px) { .shots { grid-template-columns: minmax(0, 1fr); } }

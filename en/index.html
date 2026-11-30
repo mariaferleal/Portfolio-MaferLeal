@@ -50,30 +50,16 @@
       <div class="grid-paper">
         <div class="paper-clip" aria-hidden="true"></div>
 
-        <header class="hero" id="inicio">
+        <header class="hero hero-open" id="inicio">
           <div class="profile-photo pop-in">
-            <img
-              src="../images/profile.jpg"
-              alt="Photo of Maria Fernanda Leal Pinheiro"
-            />
+            <img src="../images/profile.jpg" alt="Photo of Maria Fernanda Leal Pinheiro" />
           </div>
-
-          <div class="hero-text slide-in-right">
-            <h1 class="name">Maria Fernanda Leal Pinheiro</h1>
-            <p class="title">UX/UI Designer | Product Designer</p>
-
-            <div class="about-text">
-              <p>
-                I am a designer focused on creating clear, functional digital experiences centered on people. I work in UX/UI from understanding the problem to building accessible interfaces aligned with product goals. I am studying Software Engineering, which lets me combine design thinking with technical insight to deliver viable, scalable solutions.
-              </p>
-            </div>
-
-            <div class="hero-actions">
-              <a href="#projetos" class="btn btn-primary">
-                View projects <i class="fas fa-arrow-down" aria-hidden="true"></i>
-              </a>
-              <a href="#contato" class="btn btn-secondary">Get in touch</a>
-            </div>
+          <h1 class="name">Maria Fernanda Leal Pinheiro</h1>
+          <p class="title">UX/UI Designer | Product Designer</p>
+          <p class="hero-line">UX/UI design with the technical view of a Software Engineering student.</p>
+          <div class="hero-actions">
+            <a href="#projetos" class="btn btn-primary"> View projects <i class="fas fa-arrow-down" aria-hidden="true"></i> </a>
+            <a href="#contato" class="text-link">Get in touch</a>
           </div>
         </header>
 
@@ -82,146 +68,103 @@
             <span class="highlight">Projects</span>
           </h2>
 
-          <p class="nda-note">
+          <article class="feature feature-1">
+            <div class="feature-text">
+              <span class="case-tag">UX/UI</span>
+              <h3 class="feature-title">Job Hunter</h3>
+              <p>A recruiting platform with one path for job seekers and another for hiring companies.</p>
+              <p class="feature-role"><strong>My role</strong> I did it on my own in a two-week challenge, from wireframes to prototype.</p>
+              <div class="feature-links">
+                <a class="case-link" href="job-hunter.html"> Read the case study <i class="fas fa-arrow-right" aria-hidden="true"></i> </a>
+                <a class="case-link" href="https://www.figma.com/design/VjedWVbPC6RTenngf2oPAJ/Job-Hunter?node-id=201-17&t=JBZhq6k6SzUtnWm0-1" target="_blank" rel="noopener" > View on Figma <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> </a>
+              </div>
+            </div>
+            <figure class="feature-visual">
+              <img src="../images/job-hunter/capa.webp" alt="Job Hunter home page" width="981" height="500" loading="lazy" />
+              <figcaption>Personal project in two weeks</figcaption>
+            </figure>
+          </article>
+          <article class="feature feature-2">
+            <div class="feature-text">
+              <span class="case-tag">HR &middot; SaaS &middot; Web</span>
+              <h3 class="feature-title">Recruiting with AI</h3>
+              <p>Communication between hiring managers and recruiters happened outside the platform, information got lost and the process was slow.</p>
+              <p class="feature-role"><strong>My role</strong> I designed the briefing, the manager flow and the interview screen, ran tests and talked to recruiters.</p>
+              <div class="feature-links">
+                <a class="case-link" href="candidate-journey.html"> Read the case study <i class="fas fa-arrow-right" aria-hidden="true"></i> </a>
+              </div>
+            </div>
+            <figure class="feature-visual">
+              <ol class="mini-flow"><li>Briefing</li><li>Manager</li><li>Interview</li></ol>
+              <figcaption>The flow I designed</figcaption>
+            </figure>
+          </article>
+          <article class="feature feature-3">
+            <div class="feature-text">
+              <span class="case-tag">Healthcare &middot; Web systems</span>
+              <h3 class="feature-title">Emergency healthcare service</h3>
+              <p>A platform with a support app to bring together the whole emergency care flow.</p>
+              <p class="feature-role"><strong>My role</strong> I worked from market research to the functional prototype and talked to the committee in charge.</p>
+              <div class="feature-links">
+                <a class="case-link" href="emergency-care.html"> Read the case study <i class="fas fa-arrow-right" aria-hidden="true"></i> </a>
+              </div>
+            </div>
+            <figure class="feature-visual">
+              <div class="screens" aria-hidden="true"><span></span><span></span><span></span></div>
+              <p class="big-line">No scrolling, on any computer screen</p>
+              <figcaption>The biggest constraint of the project</figcaption>
+            </figure>
+          </article>
+
+          <h3 class="more-title">Other projects</h3>
+          <p class="more-hint">Open each one to see my role.</p>
+          <div class="minis">
+            <details class="mini">
+              <summary><span class="case-tag">Sustainability &middot; Healthcare</span><span class="mini-title">Reuse of hospital textiles</span></summary>
+              <p>A digital solution to support the reuse of textile materials from hospital environments.</p>
+              <p><strong>My role.</strong> Structure of the interfaces and the information architecture, with attention to data presentation and task organization.</p>
+            </details>
+            <details class="mini">
+              <summary><span class="case-tag">Data &middot; Enterprise systems</span><span class="mini-title">Dashboards and data panels</span></summary>
+              <p>Interfaces for viewing indicators, metrics and operational information.</p>
+              <p><strong>My role.</strong> Visual hierarchy, information architecture and components for data-dense screens.</p>
+            </details>
+            <details class="mini">
+              <summary><span class="case-tag">Insurtech &middot; B2B &middot; Web</span><span class="mini-title">Platform for insurers and brokers</span></summary>
+              <p>A digital solution for the daily routine of insurers and brokers, focused on professional activities and information management.</p>
+              <p><strong>My role.</strong> Enterprise interfaces and visual structure of the user flows for professional profiles.</p>
+            </details>
+            <details class="mini">
+              <summary><span class="case-tag">Virtual and augmented reality &middot; Healthcare</span><span class="mini-title">Healthcare with virtual and augmented reality</span></summary>
+              <p>A healthcare project with immersive technologies, three-dimensional environments and digital interaction.</p>
+              <p><strong>My role.</strong> Interaction design for digital healthcare solutions using these technologies.</p>
+            </details>
+          </div>
+
+          <div class="more-foot">
+            <a class="case-link" href="https://behance.net/mariaferleal" target="_blank" rel="noopener" > View on Behance <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i> </a>
+            <p class="case-label">Other areas of work</p>
+            <ul class="chips" aria-label="Other areas of work">
+                  <li>Landing pages</li>
+                  <li>Platform for a martial arts gym</li>
+                  <li>Interfaces for enterprise platforms</li>
+                </ul>
+          </div>
+
+          <p class="nda-line">
             <svg class="nda-lock" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <rect x="5" y="11" width="14" height="10" rx="2" />
               <path d="M8 11V8a4 4 0 0 1 8 0v3" />
               <circle cx="12" cy="16" r="1.2" fill="currentColor" stroke="none" />
             </svg>
-            <span>
-              Most of my projects are protected by contract. For that reason, I present my role and the approach of each project without showing screens or sensitive data. Details can be discussed in a conversation.
-            </span>
+            <span>Some projects are protected by contract, so I do not show client names, screens or sensitive data.</span>
           </p>
-
-          <div class="cases">
-            <article class="case-card">
-              <div class="case-logo">
-                <img src="../images/job-hunter-logo.png" alt="Job Hunter logo" width="200" height="200" loading="lazy" />
-              </div>
-              <span class="case-tag">UX/UI</span>
-              <h3 class="case-title">Job Hunter</h3>
-              <p class="case-summary">
-                A recruiting platform that connects professionals to new opportunities and helps companies find the best talent, with dedicated journeys for candidates and recruiters.
-              </p>
-              <p class="case-role">
-                <strong>My role</strong>
-                I did it on my own in a two-week challenge, from wireframes to prototype.
-              </p>
-              <a class="case-link" href="job-hunter.html">
-                Read the case study <i class="fas fa-arrow-right" aria-hidden="true"></i>
-              </a>
-              <a
-                class="case-link"
-                href="https://www.figma.com/design/VjedWVbPC6RTenngf2oPAJ/Job-Hunter?node-id=201-17&t=JBZhq6k6SzUtnWm0-1"
-                target="_blank"
-                rel="noopener"
-              >
-                View on Figma <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
-              </a>
-            </article>
-
-            <article class="case-card">
-              <span class="case-tag">HR &middot; SaaS &middot; Web</span>
-              <h3 class="case-title">Recruiting with AI</h3>
-              <p class="case-summary">
-                Communication between hiring managers and recruiters happened outside the platform, information got lost and the process was slow.
-              </p>
-              <p class="case-role">
-                <strong>My role</strong>
-                I designed the briefing, the manager flow and the interview screen, ran tests and talked to recruiters.
-              </p>
-              <a class="case-link" href="candidate-journey.html">
-                Read the case study <i class="fas fa-arrow-right" aria-hidden="true"></i>
-              </a>
-            </article>
-
-            <article class="case-card">
-              <span class="case-tag">Healthcare &middot; Web systems</span>
-              <h3 class="case-title">Emergency healthcare service</h3>
-              <p class="case-summary">
-                A platform with a support app to bring together the whole emergency care flow.
-              </p>
-              <p class="case-role">
-                <strong>My role</strong>
-                I worked from market research to the functional prototype and talked to the committee in charge.
-              </p>
-              <a class="case-link" href="emergency-care.html">
-                Read the case study <i class="fas fa-arrow-right" aria-hidden="true"></i>
-              </a>
-            </article>
-
-            <article class="case-card">
-              <span class="case-tag">Sustainability &middot; Healthcare</span>
-              <h3 class="case-title">Reuse of hospital textiles</h3>
-              <p class="case-summary">
-                A digital solution to support the reuse of textile materials from hospital environments.
-              </p>
-              <p class="case-role">
-                <strong>My role</strong>
-                Structure of the interfaces and the information architecture, with attention to data presentation and task organization.
-              </p>
-            </article>
-
-            <article class="case-card">
-              <span class="case-tag">Data &middot; Enterprise systems</span>
-              <h3 class="case-title">Dashboards and data panels</h3>
-              <p class="case-summary">
-                Interfaces for viewing indicators, metrics and operational information.
-              </p>
-              <p class="case-role">
-                <strong>My role</strong>
-                Visual hierarchy, information architecture and components for data-dense screens.
-              </p>
-            </article>
-
-            <article class="case-card">
-              <span class="case-tag">Insurtech &middot; B2B &middot; Web</span>
-              <h3 class="case-title">Platform for insurers and brokers</h3>
-              <p class="case-summary">
-                A digital solution for the daily routine of insurers and brokers, focused on professional activities and information management.
-              </p>
-              <p class="case-role">
-                <strong>My role</strong>
-                Enterprise interfaces and visual structure of the user flows for professional profiles.
-              </p>
-            </article>
-
-            <article class="case-card">
-              <span class="case-tag">Virtual and augmented reality &middot; Healthcare</span>
-              <h3 class="case-title">Healthcare with virtual and augmented reality</h3>
-              <p class="case-summary">
-                A healthcare project with immersive technologies, three-dimensional environments and digital interaction.
-              </p>
-              <p class="case-role">
-                <strong>My role</strong>
-                Interaction design for digital healthcare solutions using these technologies.
-              </p>
-            </article>
-
-            <article class="case-card case-card-empty">
-              <i class="fas fa-plus" aria-hidden="true"></i>
-              <h3 class="case-title">Other work</h3>
-              <a
-                class="case-link"
-                href="https://behance.net/mariaferleal"
-                target="_blank"
-                rel="noopener"
-              >
-                View on Behance <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
-              </a>
-              <div class="also">
-                <p class="case-label">Other areas of work</p>
-                <ul class="chips" aria-label="Other areas of work">
-                  <li>Landing pages</li>
-                  <li>Platform for a martial arts gym</li>
-                  <li>Interfaces for enterprise platforms</li>
-                </ul>
-              </div>
-            </article>
-          </div>
         </section>
 
-        <div class="paper-divider is-b" aria-hidden="true"></div>
+        <section class="section about" id="sobre">
+          <h2 class="section-title"><span class="highlight">About me</span></h2>
+          <p>I am a designer focused on creating clear, functional digital experiences centered on people. I work in UX/UI from understanding the problem to building accessible interfaces aligned with product goals. I am studying Software Engineering, which lets me combine design thinking with technical insight to deliver viable, scalable solutions.</p>
+        </section>
 
         <div class="two-col">
         <section class="section" id="experiencia">
@@ -296,8 +239,6 @@
         </section>
         </div>
 
-        <div class="paper-divider" aria-hidden="true"></div>
-
         <section class="section" id="habilidades">
           <h2 class="section-title">
             <span class="highlight">Software skills</span>
@@ -335,150 +276,41 @@
               <p class="skill-name">Sketch</p>
             </li>
           </ul>
+        
+          <h3 class="more-title">Core skills</h3>
+          <ul class="tags"><li>Market research</li><li>Organizational skills</li><li>Product management</li><li>Leadership</li><li>Teamwork</li><li>Communication</li><li>Programming (HTML and CSS)</li></ul>
         </section>
-
-        <div class="paper-divider is-tape is-sky" aria-hidden="true"></div>
 
         <section class="section" id="processo">
           <h2 class="section-title">
             <span class="highlight">Design and AI process</span>
           </h2>
-
-          <p class="bridge-intro">
-            My process goes from understanding the problem to collaborating with Product and Development. Day to day, I use artificial intelligence tools to support ideation, information organization and the optimization of design processes.
-          </p>
-
-          <ol class="steps">
-            <li class="step">
-              <span class="step-num">1</span>
-              <h3>Understanding the problem</h3>
-              <p>Understanding the context, the users and the product goals.</p>
-            </li>
-            <li class="step">
-              <span class="step-num">2</span>
-              <h3>Flows and information architecture</h3>
-              <p>Organizing user flows and the structure of information.</p>
-              <span class="step-ai">With AI, support in organizing and summarizing project information</span>
-            </li>
-            <li class="step">
-              <span class="step-num">3</span>
-              <h3>Wireframes</h3>
-              <p>Structuring screens and visual hierarchy before the final interface.</p>
-              <span class="step-ai">With AI, support in generating ideas and exploring alternatives</span>
-            </li>
-            <li class="step">
-              <span class="step-num">4</span>
-              <h3>High-fidelity UI</h3>
-              <p>Interfaces for web and mobile devices, with reusable components and visual consistency.</p>
-              <span class="step-ai">With AI, prompts integrated with Figma to document design system components</span>
-            </li>
-            <li class="step">
-              <span class="step-num">5</span>
-              <h3>Prototyping and usability</h3>
-              <p>Interactive prototypes and usability analysis to validate solutions.</p>
-            </li>
-            <li class="step">
-              <span class="step-num">6</span>
-              <h3>Collaboration with Product and Dev</h3>
-              <p>Alignment with Product and Development to deliver viable, scalable solutions.</p>
-            </li>
+          <p class="bridge-intro">My process goes from understanding the problem to collaborating with Product and Development. Day to day, I use artificial intelligence tools to support ideation, information organization and the optimization of design processes.</p>
+          <ol class="flow-steps">
+            <li><details><summary><span class="flow-num">1</span>Understanding the problem</summary><p>Understanding the context, the users and the product goals.</p></details></li>
+            <li><details><summary><span class="flow-num">2</span>Flows and information architecture</summary><p>Organizing user flows and the structure of information.</p><p class="flow-ai">With AI, support in organizing and summarizing project information</p></details></li>
+            <li><details><summary><span class="flow-num">3</span>Wireframes</summary><p>Structuring screens and visual hierarchy before the final interface.</p><p class="flow-ai">With AI, support in generating ideas and exploring alternatives</p></details></li>
+            <li><details><summary><span class="flow-num">4</span>High-fidelity UI</summary><p>Interfaces for web and mobile devices, with reusable components and visual consistency.</p><p class="flow-ai">With AI, prompts integrated with Figma to document design system components</p></details></li>
+            <li><details><summary><span class="flow-num">5</span>Prototyping and usability</summary><p>Interactive prototypes and usability analysis to validate solutions.</p></details></li>
+            <li><details><summary><span class="flow-num">6</span>Collaboration with Product and Dev</summary><p>Alignment with Product and Development to deliver viable, scalable solutions.</p></details></li>
           </ol>
-
-          <ul class="ia-extras">
-            <li class="sticky-note blue">
-              <strong>Automation with scripts</strong>
-              <span>
-                Automation of repetitive process tasks, such as counting the screens in a project's files.
-              </span>
-            </li>
-            <li class="sticky-note blue">
-              <strong>Products with AI agents</strong>
-              <span>
-                Work on a recruiting platform with an AI agent that estimates time to hire for job openings.
-              </span>
-            </li>
-          </ul>
-        </section>
-
-        <div class="paper-divider is-tape is-mint" aria-hidden="true"></div>
-
-        <section class="section" id="competencias">
-          <h2 class="section-title">
-            <span class="highlight">Core skills</span>
-          </h2>
-
-          <ul class="expertise-area">
-            <li class="sticky-note green">Market research</li>
-            <li class="sticky-note blue">Organizational skills</li>
-            <li class="sticky-note orange">Product management</li>
-            <li class="sticky-note pink">Leadership</li>
-            <li class="sticky-note purple">Teamwork</li>
-            <li class="sticky-note cyan">Communication</li>
-            <li class="sticky-note">Programming (HTML and CSS)</li>
-          </ul>
-        </section>
-
-        <div class="paper-divider" aria-hidden="true"></div>
-
-        <section class="section contact-section" id="contato">
-          <h2 class="section-title">
-            <span class="highlight">Contact</span>
-          </h2>
-
-          <p class="contact-lead">
-            Let's talk about UX/UI opportunities and projects.
-          </p>
-
-          <div class="contact-container">
-            <a
-              href="mailto:mafelealpinheiro@gmail.com"
-              class="contact-card email-card"
-            >
-              <div class="contact-icon">
-                <i class="fas fa-envelope" aria-hidden="true"></i>
-              </div>
-              <div class="contact-info">
-                <h3>Email</h3>
-                <p>mafelealpinheiro@gmail.com</p>
-              </div>
-              <div class="contact-hover"><span>Send email</span></div>
-            </a>
-
-            <a
-              href="https://linkedin.com/in/mariaferleal"
-              target="_blank"
-              rel="noopener"
-              class="contact-card linkedin-card"
-            >
-              <div class="contact-icon">
-                <i class="fab fa-linkedin-in" aria-hidden="true"></i>
-              </div>
-              <div class="contact-info">
-                <h3>LinkedIn</h3>
-                <p>linkedin.com/in/mariaferleal</p>
-              </div>
-              <div class="contact-hover"><span>View profile</span></div>
-            </a>
-
-            <a
-              href="https://behance.net/mariaferleal"
-              target="_blank"
-              rel="noopener"
-              class="contact-card behance-card"
-            >
-              <div class="contact-icon">
-                <i class="fab fa-behance" aria-hidden="true"></i>
-              </div>
-              <div class="contact-info">
-                <h3>Behance</h3>
-                <p>behance.net/mariaferleal</p>
-              </div>
-              <div class="contact-hover"><span>View portfolio</span></div>
-            </a>
+          <div class="ia-panel">
+            <h3>AI and automation in my work</h3>
+            <div class="ia-cols"><div><h4>Automation with scripts</h4><p>Automation of repetitive process tasks, such as counting the screens in a project's files.</p></div><div><h4>Products with AI agents</h4><p>Work on a recruiting platform with an AI agent that estimates time to hire for job openings.</p></div></div>
           </div>
         </section>
 
-        <p class="handwritten">Thanks for visiting my portfolio!</p>
+        <section class="section closing" id="contato">
+          <h2><span class="sr-only">Contact. </span>Shall we work together?</h2>
+          <p>Let's talk about UX/UI opportunities and projects.</p>
+          <a class="closing-mail" href="mailto:mafelealpinheiro@gmail.com">Send email</a>
+          <p class="closing-address">mafelealpinheiro@gmail.com</p>
+          <ul class="closing-links">
+            <li><a href="https://linkedin.com/in/mariaferleal" target="_blank" rel="noopener"><i class="fab fa-linkedin-in" aria-hidden="true"></i> LinkedIn</a></li>
+            <li><a href="https://behance.net/mariaferleal" target="_blank" rel="noopener"><i class="fab fa-behance" aria-hidden="true"></i> Behance</a></li>
+          </ul>
+          <p class="closing-thanks">Thanks for visiting my portfolio!</p>
+        </section>
       </div>
     </div>
 

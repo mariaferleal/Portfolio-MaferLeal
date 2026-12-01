@@ -230,27 +230,34 @@ img {
 }
 .polaroid img {
   width: 100%;
-  aspect-ratio: 1 / 1.08;
+  aspect-ratio: 571 / 739;
   object-fit: cover;
 }
 .polaroid figcaption {
   position: absolute;
-  right: 18px;
+  right: 64px;
   bottom: 12px;
   font-family: "Caveat", cursive;
   font-size: 25px;
   transform: rotate(-4deg);
 }
-.polaroid .tape.one {
-  top: -14px;
-  left: -26px;
-  transform: rotate(-30deg);
+.tape-img {
+  position: absolute;
+  height: auto;
+  pointer-events: none;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.22));
 }
-.polaroid .tape.two {
-  right: -30px;
-  bottom: 6px;
-  width: 80px;
-  transform: rotate(-35deg);
+.polaroid .tape-img.one {
+  top: -20px;
+  left: -34px;
+  width: 128px;
+  transform: rotate(-24deg);
+}
+.polaroid .tape-img.two {
+  right: -40px;
+  bottom: -10px;
+  width: 112px;
+  transform: rotate(-38deg);
 }
 
 .hero-text {
@@ -315,6 +322,15 @@ img {
   position: absolute;
   pointer-events: none;
 }
+.doodles {
+  position: absolute;
+  top: 520px;
+  left: 0;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+  z-index: 0;
+}
 
 /* ---------- Projetos ---------- */
 .projects {
@@ -342,20 +358,29 @@ img {
   margin-top: 40px;
   overflow: visible;
 }
-.case-feature .clip {
-  top: -16px;
-  left: 46%;
+.binder-img {
+  position: absolute;
+  top: -44px;
+  left: 50%;
+  width: 78px;
+  height: auto;
+  margin-left: -39px;
+  z-index: 2;
+  pointer-events: none;
+  filter: drop-shadow(0 3px 4px rgba(0, 0, 0, 0.25));
 }
 .case-feature .media {
   min-height: 330px;
   display: grid;
   place-items: center;
+  padding: 0;
+  overflow: hidden;
   background: linear-gradient(145deg, #2456bb, #3c5999);
 }
 .case-feature .media img {
-  width: 56%;
-  height: auto;
-  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.3));
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 .case-feature .body {
   padding: 40px 36px 32px;
@@ -376,20 +401,54 @@ img {
   min-height: 190px;
   display: grid;
   place-items: center;
+  padding: 24px 28px 0;
+}
+.case .media .shot {
+  width: 100%;
+  height: auto;
+  margin-bottom: 20px;
+  filter: drop-shadow(0 6px 10px rgba(60, 45, 25, 0.25));
+}
+.case .media .screen {
+  width: 74%;
+  height: auto;
+  margin: 0 0 20px auto;
+  justify-self: end;
+  filter: drop-shadow(0 6px 10px rgba(60, 45, 25, 0.25));
+}
+.case .media .phone {
+  position: absolute;
+  left: 9%;
+  bottom: 0;
+  width: 22%;
+  height: auto;
+  filter: drop-shadow(0 8px 10px rgba(0, 0, 0, 0.3));
+}
+.case .media .note {
+  position: absolute;
+  right: 4%;
+  bottom: -14px;
+  width: 38%;
+  height: auto;
+  transform: rotate(2deg);
+}
+.case .media .tape-img.corner {
+  top: -14px;
+  left: -34px;
+  width: 124px;
+  transform: rotate(-24deg);
+  z-index: 2;
+}
+.case .media .tape-img.top {
+  top: -16px;
+  left: 50%;
+  width: 150px;
+  margin-left: -20px;
+  transform: rotate(-3deg);
+  z-index: 2;
 }
 .case .media.blue { background: #8ec7ef; }
 .case .media.green { background: #ddf0cb; }
-.case .media .tape {
-  top: -12px;
-  left: -24px;
-  transform: rotate(-24deg);
-}
-.case .media .tape.right {
-  left: auto;
-  right: 18%;
-  top: -10px;
-  transform: rotate(3deg);
-}
 .case .body {
   flex: 1;
   padding: 28px 28px 26px;
@@ -436,6 +495,14 @@ img {
 }
 .note-sheet {
   padding: 56px 28px 56px 28px;
+}
+.paperclip {
+  position: absolute;
+  right: -14px;
+  bottom: 28px;
+  width: 38px;
+  height: auto;
+  pointer-events: none;
 }
 .note-sheet .clip {
   top: -14px;
@@ -518,19 +585,11 @@ img {
   font-size: 12px;
   color: var(--ink-soft);
 }
-.software .icon {
-  width: 52px;
-  height: 52px;
-  display: grid;
-  place-items: center;
+.software img {
+  width: 64px;
+  height: 64px;
   margin: 0 auto 6px;
-  background: #fff;
-  border-radius: 14px;
-  box-shadow: 0 3px 8px rgba(60, 45, 25, 0.16);
-}
-.software .icon img {
-  width: 30px;
-  height: 30px;
+  filter: drop-shadow(0 3px 5px rgba(60, 45, 25, 0.2));
 }
 .chips {
   display: flex;
@@ -549,6 +608,7 @@ img {
 .chips .c2 { background: #bfe0f4; transform: rotate(1deg); }
 .chips .c3 { background: #bfe0f4; transform: rotate(-1deg); }
 .chips .c4 { background: #bfe0f4; transform: rotate(1.5deg); }
+.chips .c4.pink { background: #f5b9c9; }
 .chips .c5 { background: #d9cdf7; transform: rotate(-1deg); }
 .chips .c6 { background: #ffe27a; transform: rotate(1deg); }
 .chips .c7 { background: #c4ead9; transform: rotate(-1.5deg); }
@@ -661,8 +721,12 @@ img {
   .case-feature .media {
     min-height: 240px;
   }
-  .doodle {
+  .doodle,
+  .doodles {
     display: none;
+  }
+  .case .media .phone {
+    left: 4%;
   }
 }
 

@@ -1,0 +1,302 @@
+/* Páginas de estudo de caso, no mesmo estilo da home.
+   Usada junto com home.css */
+
+.case-sheet {
+  padding-top: 40px;
+  padding-bottom: 80px;
+}
+
+.case-sheet > * {
+  position: relative;
+  z-index: 1;
+}
+
+.case-back {
+  display: inline-block;
+  margin-bottom: 28px;
+}
+
+/* ---------- Cabeçalho do caso ---------- */
+.case-header {
+  position: relative;
+  padding-top: 8px;
+}
+.case-header .case-tag {
+  display: block;
+  margin: 0 0 8px;
+}
+.case-header .name {
+  display: inline;
+  margin: 0;
+  padding: 0 20px 0 0;
+  font-size: 64px;
+  line-height: 1.25;
+  background: linear-gradient(transparent 6%, var(--highlight) 6%, var(--highlight) 94%, transparent 94%);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+.case-lead {
+  max-width: 680px;
+  margin: 26px 0 28px;
+  color: var(--ink-soft);
+  font-size: 22px;
+  line-height: 1.45;
+}
+
+.case-meta {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+  max-width: 900px;
+  margin: 0 0 28px;
+}
+.case-meta > div {
+  position: relative;
+  padding: 18px 20px 16px;
+  background-color: #f1efeb;
+  background-image: url("../images/paper-texture.png");
+  background-size: 480px;
+  box-shadow: var(--shadow-card);
+}
+.case-meta > div:nth-child(odd) { transform: rotate(-0.6deg); }
+.case-meta > div:nth-child(even) { transform: rotate(0.6deg); }
+.case-meta dt {
+  margin: 0 0 4px;
+  color: var(--ink-mute);
+  font-size: 15px;
+}
+.case-meta dd {
+  margin: 0;
+  font-family: "Kalam", cursive;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.35;
+}
+
+.case-nda {
+  max-width: 680px;
+  margin: 0;
+  padding: 12px 16px;
+  background: #fff7c8;
+  border-left: 4px solid #edc250;
+  color: var(--ink-soft);
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+/* ---------- Seções ---------- */
+.case-sheet .section {
+  margin-top: 64px;
+}
+.section-title {
+  margin: 0 0 20px;
+  font-weight: 400;
+}
+.section-title .highlight {
+  display: inline-block;
+  padding: 8px 36px;
+  background: var(--highlight);
+  font-family: "Shadows Into Light", cursive;
+  font-size: 26px;
+  line-height: 1.2;
+  text-transform: uppercase;
+  transform: rotate(-1deg);
+}
+.case-sheet .section p {
+  max-width: 720px;
+  margin: 0 0 14px;
+  color: var(--ink-soft);
+  font-size: 20px;
+  line-height: 1.5;
+}
+
+/* ---------- Notas adesivas ---------- */
+.case-notes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 22px;
+  max-width: 900px;
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.case-notes.two {
+  grid-template-columns: repeat(2, 1fr);
+}
+.sticky-note {
+  position: relative;
+  display: block;
+  padding: 26px 20px 20px;
+  background: #ffe27a;
+  box-shadow: 0 6px 14px rgba(60, 45, 25, 0.16), 0 1px 2px rgba(60, 45, 25, 0.12);
+  transition: transform 0.2s ease;
+}
+.sticky-note:nth-child(odd) { transform: rotate(-1.2deg); }
+.sticky-note:nth-child(even) { transform: rotate(1deg); }
+.sticky-note:hover { transform: rotate(0deg) translateY(-3px); }
+.sticky-note.pink { background: #f5b9c9; }
+.sticky-note.green { background: #c4ead9; }
+.sticky-note.blue { background: #bfe0f4; }
+.sticky-note strong {
+  display: block;
+  margin-bottom: 6px;
+  font-family: "Shadows Into Light", cursive;
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 1.15;
+  color: var(--ink);
+}
+.sticky-note span {
+  display: block;
+  color: #4a443f;
+  font-size: 17px;
+  line-height: 1.4;
+}
+.sticky-note::before {
+  content: "";
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  width: 84px;
+  height: 26px;
+  margin-left: -42px;
+  background: url("../images/home/fita-amarela.webp") center / 100% 100% no-repeat;
+  opacity: 0.9;
+  rotate: -3deg;
+  pointer-events: none;
+}
+.sticky-note.pink::before { background-image: url("../images/home/fita-vermelha.webp"); }
+.sticky-note.green::before { background-image: url("../images/home/fita-estrelas.webp"); }
+.sticky-note.blue::before { background-image: url("../images/home/fita-arco-iris.webp"); }
+
+/* ---------- Telas do projeto ---------- */
+.shots {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+  margin: 32px 0 8px;
+  align-items: start;
+}
+.shots.single,
+.shots.cover {
+  grid-template-columns: 1fr;
+}
+.shots.single .shot {
+  max-width: 560px;
+}
+.shot {
+  position: relative;
+  margin: 0;
+  padding: 14px 14px 16px;
+  background: #fff;
+  border: 1px solid rgba(70, 50, 25, 0.18);
+  box-shadow: var(--shadow-card);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.shots .shot:nth-child(odd) { transform: rotate(-0.8deg); }
+.shots .shot:nth-child(even) { transform: rotate(0.8deg); }
+.shots.cover .shot { transform: rotate(-0.4deg); }
+.shot:hover {
+  transform: rotate(0deg) translateY(-4px);
+  box-shadow: 0 16px 30px rgba(60, 45, 25, 0.18), 0 2px 4px rgba(60, 45, 25, 0.1);
+}
+.shot::before {
+  content: "";
+  position: absolute;
+  top: -14px;
+  left: 50%;
+  width: 104px;
+  height: 30px;
+  margin-left: -52px;
+  background: url("../images/home/fita-amarela.webp") center / 100% 100% no-repeat;
+  rotate: -4deg;
+  opacity: 0.92;
+  pointer-events: none;
+  z-index: 2;
+}
+.shots .shot:nth-child(even)::before {
+  background-image: url("../images/home/fita-estrelas.webp");
+  rotate: 3deg;
+}
+.shots.cover .shot::before {
+  background-image: url("../images/home/fita-vermelha.webp");
+}
+.shot a {
+  display: block;
+}
+.shot img {
+  width: 100%;
+  height: auto;
+}
+.shot figcaption {
+  margin-top: 12px;
+  color: var(--ink-mute);
+  font-family: "Caveat", cursive;
+  font-size: 22px;
+  text-align: center;
+}
+
+/* ---------- Ações no fim ---------- */
+.case-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.case-sheet > p:last-child {
+  margin-top: 56px;
+}
+.btn-primary {
+  background: var(--ink);
+  color: #fff;
+}
+.btn-secondary {
+  background: #ffeb3b;
+  color: var(--ink);
+}
+
+/* ---------- Animações simples ---------- */
+@keyframes case-flutter {
+  from { rotate: -3deg; }
+  to { rotate: 3deg; }
+}
+.shot::before,
+.sticky-note::before {
+  animation: case-flutter 4.5s ease-in-out infinite alternate;
+}
+.sticky-note:nth-child(2)::before { animation-delay: -1.5s; }
+.sticky-note:nth-child(3)::before { animation-delay: -3s; }
+
+.reveal .shot,
+.reveal.sticky-note {
+  transition-property: opacity, translate, transform, box-shadow;
+}
+
+/* ---------- Telas menores ---------- */
+@media (max-width: 960px) {
+  .case-header .name {
+    font-size: 48px;
+  }
+  .shots,
+  .case-notes.two {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 560px) {
+  .case-header .name {
+    font-size: 38px;
+  }
+  .case-lead {
+    font-size: 19px;
+  }
+  .case-sheet .section p {
+    font-size: 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shot::before,
+  .sticky-note::before {
+    animation: none !important;
+  }
+}

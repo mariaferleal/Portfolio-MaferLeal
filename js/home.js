@@ -32,4 +32,32 @@ document.addEventListener('DOMContentLoaded', function () {
   Object.keys(targets).forEach(function (id) {
     observer.observe(targets[id].section);
   });
+
+  // Entrada suave dos elementos ao rolar a página
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduce || !('IntersectionObserver' in window)) return;
+
+  var items = document.querySelectorAll(
+    '.label, .paper-card, .contact-card, .software li, .chips li, .contact-lead, .thanks, .case-header, .section-title, .section p, .case-meta > div, .shot, .sticky-note, .case-actions'
+  );
+  var reveal = new IntersectionObserver(
+    function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('visible');
+        reveal.unobserve(entry.target);
+      });
+    },
+    { threshold: 0.12 }
+  );
+  items.forEach(function (el, i) {
+    el.classList.add('reveal');
+    el.style.transitionDelay = (i % 4) * 0.08 + 's';
+    el.addEventListener('transitionend', function clear(e) {
+      if (e.propertyName !== 'opacity') return;
+      el.style.transitionDelay = '';
+      el.removeEventListener('transitionend', clear);
+    });
+    reveal.observe(el);
+  });
 });

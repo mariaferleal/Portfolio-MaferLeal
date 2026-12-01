@@ -33,11 +33,7 @@ body {
   margin: 0;
   color: var(--ink);
   font-family: "Indie Flower", cursive;
-  background-color: var(--paper);
-  background-image:
-    linear-gradient(rgba(76, 70, 63, 0.055) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(76, 70, 63, 0.055) 1px, transparent 1px);
-  background-size: 24px 24px;
+  background-color: #ebe8e1;
   cursor: url("../images/cursors/cursor.png") 1 1, auto;
 }
 
@@ -749,11 +745,114 @@ img {
   }
 }
 
+
+
+/* ---------- Animações simples ---------- */
+@keyframes float {
+  from { translate: 0 -5px; }
+  to { translate: 0 5px; }
+}
+@keyframes flutter {
+  from { rotate: -2.5deg; }
+  to { rotate: 2.5deg; }
+}
+@keyframes sway {
+  from { rotate: -1.2deg; }
+  to { rotate: 1.2deg; }
+}
+@keyframes wiggle {
+  0%, 85%, 100% { rotate: 0deg; }
+  90% { rotate: 6deg; }
+  95% { rotate: -5deg; }
+}
+@keyframes drift {
+  from { translate: 0 -4px; opacity: 0.8; }
+  to { translate: 0 4px; opacity: 1; }
+}
+
+.polaroid {
+  animation: sway 6s ease-in-out infinite alternate;
+  transition: transform 0.3s ease;
+}
+.polaroid:hover {
+  transform: rotate(0deg) scale(1.02);
+}
+.tape-img {
+  animation: flutter 4s ease-in-out infinite alternate;
+}
+.tape-img.two { animation-delay: -1s; }
+.tape-img.corner { animation-delay: -2s; }
+.tape-img.top { animation-delay: -3s; }
+.binder-img {
+  transform-origin: 50% 20%;
+  animation: wiggle 7s ease-in-out infinite;
+}
+.paperclip {
+  transform-origin: 50% 0;
+  animation: wiggle 9s ease-in-out infinite;
+  animation-delay: -3s;
+}
+.doodles {
+  animation: drift 7s ease-in-out infinite alternate;
+}
+
+.case-feature .media img,
+.case .media .shot,
+.case .media .screen {
+  animation: float 6s ease-in-out infinite alternate;
+}
+.case .media .phone {
+  animation: float 5s ease-in-out infinite alternate;
+  animation-delay: -2s;
+}
+.case .media .note {
+  animation: float 4.5s ease-in-out infinite alternate;
+  animation-delay: -1s;
+}
+
+.paper-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.paper-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 30px rgba(60, 45, 25, 0.18), 0 2px 4px rgba(60, 45, 25, 0.1);
+}
+.software img {
+  transition: translate 0.2s ease;
+}
+.software li:hover img {
+  translate: 0 -6px;
+}
+.chips li {
+  transition: scale 0.2s ease;
+}
+.chips li:hover {
+  scale: 1.08;
+}
+
+/* Entrada ao rolar a página, ativada pelo js/home.js */
+.reveal {
+  opacity: 0;
+  translate: 0 26px;
+  transition: opacity 0.6s ease, translate 0.6s ease, transform 0.25s ease, box-shadow 0.25s ease, scale 0.2s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  translate: 0 0;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
-  * {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
     transition: none !important;
+  }
+  .reveal {
+    opacity: 1;
+    translate: none;
   }
 }

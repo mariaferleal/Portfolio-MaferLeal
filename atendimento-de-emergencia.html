@@ -20,7 +20,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Indie+Flower&family=Kalam:wght@300;400;700&family=Shadows+Into+Light&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Indie+Flower&family=Kalam:wght@300;400;700&family=Momo+Signature&family=Shadows+Into+Light&family=Work+Sans:wght@400;600&display=swap"
       rel="stylesheet"
     />
     <link
@@ -28,17 +28,25 @@
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
     />
     <link rel="alternate" hreflang="en" href="en/emergency-care.html" />
-    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/home.css" />
+    <link rel="stylesheet" href="css/case.css" />
   </head>
   <body>
     <a class="skip-link" href="#contexto">Pular para o conteúdo</a>
-    <div class="container">
-      <nav class="topbar" aria-label="Navegação principal">
-        <a href="./" class="topbar-brand">maferleal</a>
-        <a class="case-link case-back" href="./#projetos">&larr; Voltar aos projetos</a>
-        <a class="lang-switch" href="en/emergency-care.html" hreflang="en" lang="en" title="Read in English">EN</a>
+    <div class="page">
+      <nav aria-label="Navegação principal">
+        <ul class="tabs">
+          <li><a class="tab tab-brand" href="./">Mafer Leal</a></li>
+          <li><a class="tab tab-projetos is-active" href="./#projetos" aria-current="page">Projetos</a></li>
+          <li><a class="tab tab-experiencia" href="./#experiencia">Experiência</a></li>
+          <li><a class="tab tab-formacao" href="./#formacao">Formação</a></li>
+          <li><a class="tab tab-habilidades" href="./#habilidades">Habilidades</a></li>
+          <li><a class="tab tab-contato" href="./#contato">Contato</a></li>
+          <li><a class="tab tab-lang" href="en/emergency-care.html" hreflang="en" lang="en" title="Read in English">English</a></li>
+        </ul>
       </nav>
-      <main class="grid-paper case-page">
+      <main class="sheet case-sheet">
+        <a class="case-link case-back" href="./#projetos">&larr; Voltar aos projetos</a>
         <header class="case-header">
           <span class="case-tag">Saúde &middot; Web e app</span>
           <h1 class="name">Atendimento de emergência em saúde</h1>
@@ -74,6 +82,8 @@
         <p><a class="btn btn-secondary" href="./#projetos">&larr; Voltar aos projetos</a></p>
       </main>
     </div>
+    <div class="footer-band" aria-hidden="true"></div>
+    <script src="js/home.js"></script>
     <script
       data-goatcounter="https://mariaferleal.goatcounter.com/count"
       async

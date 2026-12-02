@@ -738,6 +738,26 @@ button:focus-visible {
   .tab-brand {
     font-size: 17px;
   }
+  /* Fitas menores e sem sair da tela no celular */
+  .polaroid .tape-img.one {
+    top: -14px;
+    left: -2px;
+    width: 76px;
+  }
+  .polaroid .tape-img.two {
+    right: 2px;
+    bottom: -4px;
+    width: 64px;
+  }
+  .polaroid figcaption {
+    right: 78px;
+    font-size: 22px;
+  }
+  .case .media .tape-img.corner {
+    top: -10px;
+    left: -2px;
+    width: 84px;
+  }
   .tabs.has-more {
     -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 36px), transparent);
     mask-image: linear-gradient(90deg, #000 calc(100% - 36px), transparent);

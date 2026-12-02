@@ -156,56 +156,6 @@ img {
   transform: rotate(-1deg);
 }
 
-/* ---------- Fitas e clipes ---------- */
-.tape {
-  position: absolute;
-  width: 92px;
-  height: 28px;
-  opacity: 0.88;
-  pointer-events: none;
-  background-color: #f6d872;
-  background-image:
-    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.35) 0 6px, transparent 6px 12px),
-    repeating-linear-gradient(0deg, rgba(255, 255, 255, 0.35) 0 6px, transparent 6px 12px);
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.18);
-}
-.tape.red {
-  background-color: #e45d7d;
-}
-.tape.pastel {
-  background-color: #bdd0c9;
-}
-.tape.blue {
-  background-color: #8ec7ef;
-}
-.tape.purple {
-  background-color: #b8a2f2;
-}
-
-.clip {
-  position: absolute;
-  width: 46px;
-  height: 34px;
-  border-radius: 6px 6px 3px 3px;
-  pointer-events: none;
-  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.25);
-}
-.clip::before {
-  content: "";
-  position: absolute;
-  left: 50%;
-  top: -16px;
-  width: 30px;
-  height: 22px;
-  margin-left: -15px;
-  border: 4px solid currentColor;
-  border-bottom: 0;
-  border-radius: 14px 14px 0 0;
-}
-.clip.red { background: #e63943; color: #b72a32; }
-.clip.blue { background: #1769ff; color: #1052c4; }
-.clip.pink { background: #ff94b0; color: #e0708f; }
-
 /* ---------- Apresentação ---------- */
 .hero {
   display: grid;
@@ -366,7 +316,7 @@ img {
   filter: drop-shadow(0 3px 4px rgba(0, 0, 0, 0.25));
 }
 .case-feature .media {
-  min-height: 330px;
+  min-height: 378px;
   display: grid;
   place-items: center;
   padding: 0;
@@ -379,7 +329,7 @@ img {
   object-fit: cover;
 }
 .case-feature .body {
-  padding: 40px 36px 32px;
+  padding: 64px 40px 40px;
 }
 
 .cases-pair {
@@ -394,7 +344,7 @@ img {
 }
 .case .media {
   position: relative;
-  min-height: 190px;
+  min-height: 286px;
   display: grid;
   place-items: center;
   padding: 24px 28px 0;
@@ -447,7 +397,7 @@ img {
 .case .media.green { background: #ddf0cb; }
 .case .body {
   flex: 1;
-  padding: 28px 28px 26px;
+  padding: 40px 36px 36px;
 }
 
 .case-tag {
@@ -500,10 +450,10 @@ img {
   height: auto;
   pointer-events: none;
 }
-.note-sheet .clip {
-  top: -14px;
-  left: 50%;
-  margin-left: -23px;
+.note-sheet .binder-img {
+  top: -54px;
+  width: 80px;
+  margin-left: -40px;
 }
 .note-sheet h2 {
   margin: 0 0 28px;
@@ -641,11 +591,10 @@ img {
 .contact-card:focus-visible {
   transform: translateY(-3px) rotate(-0.5deg);
 }
-.contact-card .tape {
-  top: -12px;
-  left: 26%;
-  width: 72px;
-  height: 22px;
+.contact-card .tape-img {
+  top: -18px;
+  left: 30%;
+  width: 104px;
   transform: rotate(-3deg);
 }
 .contact-icon {
@@ -783,6 +732,9 @@ img {
 .tape-img.two { animation-delay: -1s; }
 .tape-img.corner { animation-delay: -2s; }
 .tape-img.top { animation-delay: -3s; }
+.contact-card:nth-child(2) .tape-img { animation-delay: -1.5s; }
+.contact-card:nth-child(3) .tape-img { animation-delay: -3s; }
+.note-sheet .binder-img { animation-delay: -2s; }
 .binder-img {
   transform-origin: 50% 20%;
   animation: wiggle 7s ease-in-out infinite;

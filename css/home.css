@@ -69,10 +69,12 @@ img {
 }
 
 /* ---------- Abas ---------- */
-.tabs {
+.page > nav {
   position: sticky;
   top: 0;
   z-index: 50;
+}
+.tabs {
   display: flex;
   height: 48px;
   margin: 0;
@@ -714,8 +716,20 @@ img {
   .about {
     font-size: 19px;
   }
+  .tabs li {
+    flex: 0 0 auto;
+    min-width: 0;
+  }
   .tab {
-    font-size: 20px;
+    padding: 10px 16px 11px;
+    font-size: 19px;
+  }
+  .tab-brand {
+    font-size: 17px;
+  }
+  .tabs.has-more {
+    -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 36px), transparent);
+    mask-image: linear-gradient(90deg, #000 calc(100% - 36px), transparent);
   }
 }
 

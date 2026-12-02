@@ -1,5 +1,23 @@
 // Marca a aba da seção que está na tela
 document.addEventListener('DOMContentLoaded', function () {
+  // Menu rolável no celular, com sinal de que ainda tem abas para o lado
+  var bar = document.querySelector('.tabs');
+  function updateMore() {
+    if (!bar) return;
+    var more = bar.scrollWidth - bar.clientWidth - bar.scrollLeft > 4;
+    bar.classList.toggle('has-more', more);
+  }
+  function centerTab(tab) {
+    if (!bar || bar.scrollWidth <= bar.clientWidth) return;
+    var left = tab.offsetLeft - (bar.clientWidth - tab.offsetWidth) / 2;
+    bar.scrollTo({ left: left, behavior: 'smooth' });
+  }
+  if (bar) {
+    bar.addEventListener('scroll', updateMore, { passive: true });
+    window.addEventListener('resize', updateMore);
+    updateMore();
+  }
+
   var tabs = document.querySelectorAll('.tabs a[href^="#"]');
   var targets = {};
 
@@ -23,6 +41,7 @@ document.addEventListener('DOMContentLoaded', function () {
         if (current && entry.target.id !== 'inicio') {
           current.tab.classList.add('is-active');
           current.tab.setAttribute('aria-current', 'true');
+          centerTab(current.tab);
         }
       });
     },

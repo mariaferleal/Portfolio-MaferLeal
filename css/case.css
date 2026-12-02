@@ -6,7 +6,7 @@
   padding-bottom: 80px;
 }
 
-.case-sheet > * {
+.case-sheet > :not(.rabisco) {
   position: relative;
   z-index: 1;
 }
@@ -300,3 +300,11 @@
     animation: none !important;
   }
 }
+
+/* Rabiscos de fundo nas páginas de caso, em porcentagem da altura */
+.case-sheet .rabisco.r1 { top: 5%; right: 30px; left: auto; }
+.case-sheet .rabisco.r3 { top: 24%; left: 22px; right: auto; }
+.case-sheet .rabisco.r4 { top: 44%; right: 18px; left: auto; }
+.case-sheet .rabisco.r5 { top: 63%; left: 12px; right: auto; }
+.case-sheet .rabisco.r6 { top: 80%; right: 30px; left: auto; }
+.case-sheet .rabisco.r7 { top: 92%; left: 20px; right: auto; }

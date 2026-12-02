@@ -34,6 +34,7 @@ body {
   color: var(--ink);
   font-family: "Indie Flower", cursive;
   background-color: #ebe8e1;
+  overflow-x: clip;
   cursor: url("../images/cursors/cursor.png") 1 1, auto;
 }
 
@@ -141,6 +142,7 @@ img {
   border-left: 1px solid var(--line);
   border-right: 1px solid var(--line);
   padding: 0 96px 72px;
+  overflow-x: clip;
 }
 
 .label {
@@ -455,6 +457,16 @@ img {
   width: 80px;
   margin-left: -40px;
 }
+#experiencia,
+#formacao {
+  min-height: 632px;
+  background-color: #f6f6f6;
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+}
+#experiencia { background-image: url("../images/home/papel-experiencia.webp"); }
+#formacao { background-image: url("../images/home/papel-formacao.webp"); }
 .note-sheet h2 {
   margin: 0 0 28px;
   font-family: "Shadows Into Light", cursive;
@@ -650,6 +662,15 @@ img {
   .polaroid {
     width: min(320px, 100%);
   }
+  .polaroid .tape-img.one {
+    left: -14px;
+    width: 104px;
+  }
+  .polaroid .tape-img.two {
+    right: -4px;
+    bottom: -8px;
+    width: 92px;
+  }
   .hero-text {
     justify-self: stretch;
   }
@@ -665,6 +686,10 @@ img {
   }
   .case-feature .media {
     min-height: 240px;
+  }
+  #experiencia,
+  #formacao {
+    min-height: 0;
   }
   .doodle,
   .doodles {
@@ -806,5 +831,35 @@ img {
   .reveal {
     opacity: 1;
     translate: none;
+  }
+}
+
+/* ---------- Rabiscos de fundo ---------- */
+.rabisco {
+  position: absolute;
+  height: auto;
+  opacity: 0.8;
+  pointer-events: none;
+  z-index: 0;
+  animation: drift 8s ease-in-out infinite alternate;
+}
+.rabisco.r1 { width: 54px; top: 120px; right: 28px; }
+.rabisco.r2 { width: 92px; top: 400px; left: 880px; animation-delay: -2s; }
+.rabisco.r3 { width: 58px; top: 1010px; right: 22px; animation-delay: -4s; }
+.rabisco.r4 { width: 66px; top: 1460px; left: 14px; animation-delay: -1s; }
+.rabisco.r5 { width: 96px; top: 2010px; right: 8px; animation-delay: -3s; }
+.rabisco.r6 { width: 50px; top: 1950px; left: 22px; animation-delay: -5s; }
+.rabisco.r7 { width: 72px; top: 2650px; left: 12px; animation-delay: -2.5s; }
+.rabisco.r8 { width: 44px; top: 2540px; right: 30px; animation-delay: -6s; }
+
+@media (max-width: 960px) {
+  .rabisco {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rabisco {
+    animation: none !important;
   }
 }

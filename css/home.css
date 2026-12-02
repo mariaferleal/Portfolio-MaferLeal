@@ -48,6 +48,16 @@ img {
   display: block;
 }
 
+/* Foco visível para quem navega pelo teclado */
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+.tab:focus-visible {
+  outline-offset: -5px;
+}
+
 .skip-link {
   position: absolute;
   left: -999px;
@@ -424,6 +434,7 @@ img {
 }
 .case-link {
   display: inline-block;
+  padding: 4px 2px;
   color: var(--ink);
   font-family: "Kalam", cursive;
   font-weight: 700;

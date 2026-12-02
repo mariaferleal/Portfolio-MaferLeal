@@ -224,9 +224,9 @@ button:focus-visible {
   padding-top: 8px;
 }
 .kicker {
-  margin: 0 0 4px;
-  color: var(--ink-mute);
-  font-size: 17px;
+  margin: 0 0 18px;
+  color: var(--ink-soft);
+  font-size: 19px;
 }
 .name {
   margin: 0;
@@ -737,6 +737,25 @@ button:focus-visible {
   }
   .tab-brand {
     font-size: 17px;
+  }
+  /* Experiência e formação mais compactas no celular */
+  .note-sheet {
+    padding: 44px 22px 44px;
+  }
+  .note-sheet h2 {
+    font-size: 36px;
+    margin-bottom: 22px;
+  }
+  .timeline li {
+    padding: 0 0 22px 34px;
+  }
+  .timeline .position {
+    font-size: 19px;
+  }
+  .timeline .place,
+  .timeline .date {
+    font-size: 15px;
+    line-height: 1.35;
   }
   /* Fitas menores e sem sair da tela no celular */
   .polaroid .tape-img.one {

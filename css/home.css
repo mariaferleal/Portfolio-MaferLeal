@@ -173,33 +173,36 @@ button:focus-visible {
 /* ---------- Apresentação ---------- */
 .hero {
   display: grid;
-  grid-template-columns: 330px 1fr;
-  gap: 56px;
+  grid-template-columns: 312px 1fr;
+  gap: 78px;
   align-items: start;
   padding-top: 44px;
 }
 
 .polaroid {
   position: relative;
-  margin: 0;
-  padding: 14px 14px 56px;
+  width: 291px;
+  margin: 0 auto;
+  padding: 12px 12px 48px;
   background: #fff;
   border: 1px solid rgba(70, 50, 25, 0.2);
   box-shadow: var(--shadow-card);
   transform: rotate(-3deg);
 }
-.polaroid img {
+.polaroid img:not(.tape-img) {
   width: 100%;
-  aspect-ratio: 571 / 739;
+  aspect-ratio: 267 / 356;
   object-fit: cover;
 }
 .polaroid figcaption {
   position: absolute;
-  right: 64px;
-  bottom: 12px;
+  left: 144px;
+  top: 368px;
   font-family: "Caveat", cursive;
   font-size: 25px;
-  transform: rotate(-4deg);
+  line-height: 37.5px;
+  white-space: nowrap;
+  transform: rotate(-2deg);
 }
 .tape-img {
   position: absolute;
@@ -207,17 +210,16 @@ button:focus-visible {
   pointer-events: none;
   filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.22));
 }
+/* As imagens das fitas já vêm inclinadas, então ficam no tamanho do design */
 .polaroid .tape-img.one {
-  top: -20px;
-  left: -34px;
-  width: 128px;
-  transform: rotate(-24deg);
+  top: -21px;
+  left: -58px;
+  width: 144px;
 }
 .polaroid .tape-img.two {
-  right: -40px;
-  bottom: -10px;
-  width: 112px;
-  transform: rotate(-38deg);
+  top: 376px;
+  left: 216px;
+  width: 134px;
 }
 
 .hero-text {
@@ -688,16 +690,17 @@ button:focus-visible {
     justify-items: center;
   }
   .polaroid {
-    width: min(320px, 100%);
+    width: min(291px, 100%);
   }
   .polaroid .tape-img.one {
-    left: -14px;
-    width: 104px;
+    top: -14px;
+    left: -24px;
+    width: 100px;
   }
   .polaroid .tape-img.two {
-    right: -4px;
-    bottom: -8px;
-    width: 92px;
+    top: 386px;
+    left: 222px;
+    width: 88px;
   }
   .hero-text {
     justify-self: stretch;
@@ -762,18 +765,7 @@ button:focus-visible {
   }
   /* Fitas menores e sem sair da tela no celular */
   .polaroid .tape-img.one {
-    top: -14px;
-    left: -2px;
-    width: 76px;
-  }
-  .polaroid .tape-img.two {
-    right: 2px;
-    bottom: -4px;
-    width: 64px;
-  }
-  .polaroid figcaption {
-    right: 78px;
-    font-size: 22px;
+    left: -10px;
   }
   .case .media .tape-img.corner {
     top: -10px;

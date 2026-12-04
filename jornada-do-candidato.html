@@ -30,8 +30,23 @@
     <link rel="alternate" hreflang="en" href="en/candidate-journey.html" />
     <link rel="stylesheet" href="css/home.css" />
     <link rel="stylesheet" href="css/case.css" />
+      <script>
+      /* Tela de carregamento só na primeira visita da sessão e sem movimento reduzido */
+      try {
+        if (!sessionStorage.getItem('mafer-loaded') && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          document.documentElement.classList.add('has-loader');
+        }
+      } catch (e) {}
+    </script>
   </head>
   <body>
+    <div class="loader" id="loader" aria-hidden="true">
+      <div class="loader-card">
+        <span class="loader-name">Mafer Leal</span>
+        <span class="loader-bar"><i></i></span>
+        <span class="loader-sub">UX/UI Designer</span>
+      </div>
+    </div>
     <a class="skip-link" href="#contexto">Pular para o conteúdo</a>
     <div class="page">
       <nav aria-label="Navegação principal">

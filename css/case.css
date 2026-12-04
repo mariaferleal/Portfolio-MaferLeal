@@ -95,7 +95,7 @@
 .section-title .highlight {
   display: inline-block;
   padding: 8px 36px;
-  background: var(--highlight);
+  background: linear-gradient(var(--highlight), var(--highlight)) no-repeat left center / 100% 100%;
   font-family: "Shadows Into Light", cursive;
   font-size: 26px;
   line-height: 1.2;
@@ -308,3 +308,8 @@
 .case-sheet .rabisco.r5 { top: 63%; left: 12px; right: auto; }
 .case-sheet .rabisco.r6 { top: 80%; right: 30px; left: auto; }
 .case-sheet .rabisco.r7 { top: 92%; left: 20px; right: auto; }
+
+/* Marca-texto que corre quando o título aparece */
+.section-title.visible .highlight {
+  animation: sweep 0.8s ease-out 0.15s both;
+}

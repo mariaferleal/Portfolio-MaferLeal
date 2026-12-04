@@ -161,7 +161,7 @@ button:focus-visible {
   display: inline-block;
   margin: 0;
   padding: 8px 40px 8px 40px;
-  background: var(--highlight);
+  background: linear-gradient(var(--highlight), var(--highlight)) no-repeat left center / 100% 100%;
   font-family: "Shadows Into Light", cursive;
   font-weight: 400;
   font-size: 26px;
@@ -238,7 +238,7 @@ button:focus-visible {
   line-height: 1.02;
 }
 .name .mark {
-  background: linear-gradient(transparent 6%, var(--highlight) 6%, var(--highlight) 94%, transparent 94%);
+  background: linear-gradient(transparent 6%, var(--highlight) 6%, var(--highlight) 94%, transparent 94%) no-repeat left center / 100% 100%;
   padding-right: 24px;
 }
 .about {
@@ -921,4 +921,168 @@ button:focus-visible {
   .rabisco {
     animation: none !important;
   }
+}
+
+
+/* ---------- Tela de carregamento ---------- */
+.loader {
+  display: none;
+}
+.has-loader .loader {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #ebe8e1;
+  transition: opacity 0.5s ease, translate 0.6s cubic-bezier(0.7, 0, 0.3, 1);
+}
+.loader.is-done {
+  opacity: 0;
+  translate: 0 -24px;
+  pointer-events: none;
+}
+.loader-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  width: min(300px, 80vw);
+  padding: 44px 28px 30px;
+  background-color: #fff;
+  background-image:
+    linear-gradient(rgba(120, 110, 95, 0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(120, 110, 95, 0.12) 1px, transparent 1px);
+  background-size: 24px 24px;
+  box-shadow: 2px 13px 22px rgba(40, 31, 23, 0.18);
+  rotate: -2deg;
+  animation: pop 0.7s cubic-bezier(0.2, 0.8, 0.3, 1) both;
+}
+.loader-card::before {
+  content: "";
+  position: absolute;
+  top: -22px;
+  left: 50%;
+  width: 120px;
+  height: 64px;
+  margin-left: -60px;
+  background: url("../images/home/fita-amarela.webp") center / contain no-repeat;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.22));
+  animation: flutter 3s ease-in-out infinite alternate;
+}
+.loader-name {
+  font-family: "Momo Signature", cursive;
+  font-size: 44px;
+  line-height: 1.1;
+  color: #d52121;
+}
+.loader-bar {
+  display: block;
+  width: 70%;
+  height: 12px;
+  background: rgba(36, 33, 31, 0.08);
+  overflow: hidden;
+}
+.loader-bar i {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: #ffeb3b;
+  transform-origin: left;
+  animation: loadfill 1s cubic-bezier(0.6, 0.1, 0.2, 1) both;
+}
+.loader-sub {
+  font-family: "Shadows Into Light", cursive;
+  font-size: 20px;
+  color: var(--ink-soft);
+}
+@keyframes loadfill {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+/* ---------- Entrada da página ---------- */
+:root {
+  --start: 0s;
+}
+.has-loader {
+  --start: 0.2s;
+}
+@keyframes rise {
+  from { opacity: 0; translate: 0 18px; }
+  to { opacity: 1; translate: 0 0; }
+}
+@keyframes pop {
+  from { opacity: 0; translate: 0 26px; scale: 0.95; }
+  to { opacity: 1; translate: 0 0; scale: 1; }
+}
+@keyframes sweep {
+  from { background-size: 0% 100%; }
+  to { background-size: 100% 100%; }
+}
+@keyframes stick {
+  from { opacity: 0; scale: 1.6; }
+  to { opacity: 1; scale: 1; }
+}
+@keyframes pagein {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+/* No carregamento, a entrada espera a cortina sair */
+.has-loader:not(.is-ready) .polaroid,
+.has-loader:not(.is-ready) .polaroid .tape-img,
+.has-loader:not(.is-ready) .hero-text > *,
+.has-loader:not(.is-ready) .name .mark {
+  animation-play-state: paused;
+}
+.page {
+  animation: pagein 0.5s ease both;
+}
+.polaroid {
+  animation: pop 0.8s cubic-bezier(0.2, 0.8, 0.3, 1) var(--start) both;
+}
+.polaroid .tape-img.one {
+  animation: stick 0.5s cubic-bezier(0.3, 1.6, 0.5, 1) calc(var(--start) + 0.7s) both,
+    flutter 4s ease-in-out infinite alternate;
+}
+.polaroid .tape-img.two {
+  animation: stick 0.5s cubic-bezier(0.3, 1.6, 0.5, 1) calc(var(--start) + 0.9s) both,
+    flutter 4s ease-in-out -1s infinite alternate;
+}
+.hero-text > * {
+  animation: rise 0.6s ease-out both;
+}
+.hero-text .kicker { animation-delay: calc(var(--start) + 0.1s); }
+.hero-text .name { animation-delay: calc(var(--start) + 0.2s); }
+.hero-text .about { animation-delay: calc(var(--start) + 0.4s); }
+.hero-text .actions { animation-delay: calc(var(--start) + 0.55s); }
+.name .mark {
+  animation: sweep 0.7s ease-out calc(var(--start) + 0.5s) both;
+}
+
+/* Marca-texto que corre quando o título aparece */
+.label.visible {
+  animation: sweep 0.8s ease-out 0.15s both;
+}
+
+/* Botões */
+.btn:active {
+  translate: 2px 2px;
+  box-shadow: 1px 1px 0 rgba(36, 33, 31, 0.85);
+}
+
+/* Barra de progresso da rolagem */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 60;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, #ffe27a, #86e0c4, #ff94b0, #b8a2f2, #ffb668);
+  transform: scaleX(0);
+  transform-origin: left;
+  pointer-events: none;
 }

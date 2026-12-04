@@ -8,7 +8,7 @@ document.addEventListener('DOMContentLoaded', function () {
     var hideLoader = function () {
       if (hidden) return;
       hidden = true;
-      var wait = Math.max(0, 1100 - performance.now());
+      var wait = Math.max(0, 2000 - performance.now());
       setTimeout(function () {
         root.classList.add('is-ready');
         document.dispatchEvent(new Event('mafer:ready'));
@@ -19,7 +19,7 @@ document.addEventListener('DOMContentLoaded', function () {
     };
     if (document.readyState === 'complete') hideLoader();
     else window.addEventListener('load', hideLoader);
-    setTimeout(hideLoader, 4000);
+    setTimeout(hideLoader, 5000);
   } else if (loader) {
     loader.remove();
   }

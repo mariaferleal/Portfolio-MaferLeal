@@ -309,8 +309,6 @@ button:focus-visible {
 .paper-card {
   position: relative;
   background-color: #f1efeb;
-  background-image: url("../images/paper-texture.png");
-  background-size: 480px;
   box-shadow: var(--shadow-card);
 }
 
@@ -1019,8 +1017,8 @@ button:focus-visible {
   to { opacity: 1; translate: 0 0; scale: 1; }
 }
 @keyframes sweep {
-  from { background-size: 0% 100%; }
-  to { background-size: 100% 100%; }
+  from { clip-path: inset(-20% 100% -20% -2%); }
+  to { clip-path: inset(-20% -2% -20% -2%); }
 }
 @keyframes stick {
   from { opacity: 0; scale: 1.6; }
@@ -1084,5 +1082,49 @@ button:focus-visible {
   background: linear-gradient(90deg, #ffe27a, #86e0c4, #ff94b0, #b8a2f2, #ffb668);
   transform: scaleX(0);
   transform-origin: left;
+  pointer-events: none;
+}
+
+
+/* ---------- Textura de papel clara em tudo que é papel ---------- */
+:root {
+  --paper: url("../images/paper-texture.webp");
+}
+.paper-card,
+.contact-card,
+.polaroid,
+.chips li[class],
+.tab-projetos,
+.tab-experiencia,
+.tab-formacao,
+.tab-habilidades,
+.tab-contato {
+  background-image: var(--paper);
+  background-size: 640px;
+  background-blend-mode: multiply;
+}
+.contact-card,
+.polaroid {
+  background-color: #fcfbf8;
+}
+.label {
+  background: var(--paper), linear-gradient(var(--highlight), var(--highlight));
+  background-size: 640px, 100% 100%;
+  background-blend-mode: multiply, normal;
+}
+/* Textura por cima dos blocos coloridos dos cards de projeto */
+.case-feature .media,
+.case .media {
+  position: relative;
+}
+.case-feature .media::after,
+.case .media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--paper);
+  background-size: 640px;
+  mix-blend-mode: multiply;
+  opacity: 0.55;
   pointer-events: none;
 }

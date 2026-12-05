@@ -54,8 +54,6 @@
   position: relative;
   padding: 18px 20px 16px;
   background-color: #f1efeb;
-  background-image: url("../images/paper-texture.png");
-  background-size: 480px;
   box-shadow: var(--shadow-card);
 }
 .case-meta > div:nth-child(odd) { transform: rotate(-0.6deg); }
@@ -312,4 +310,23 @@
 /* Marca-texto que corre quando o título aparece */
 .section-title.visible .highlight {
   animation: sweep 0.8s ease-out 0.15s both;
+}
+
+
+/* Textura de papel clara */
+.case-meta > div,
+.case-nda,
+.sticky-note[class],
+.shot {
+  background-image: var(--paper);
+  background-size: 640px;
+  background-blend-mode: multiply;
+}
+.shot {
+  background-color: #fcfbf8;
+}
+.section-title .highlight {
+  background: var(--paper), linear-gradient(var(--highlight), var(--highlight));
+  background-size: 640px, 100% 100%;
+  background-blend-mode: multiply, normal;
 }
